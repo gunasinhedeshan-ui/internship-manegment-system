@@ -1,0 +1,426 @@
+.worklog-page {
+  min-height: 100%;
+  padding: 40px;
+  background: #f5f7fb;
+}
+
+.worklog-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 30px;
+}
+
+.worklog-eyebrow {
+  color: #2563eb;
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 0.1em;
+}
+
+.worklog-header h1 {
+  margin: 10px 0 8px;
+  color: #17213a;
+  font-size: 42px;
+  line-height: 1.1;
+}
+
+.worklog-header p {
+  margin: 0;
+  color: #64748b;
+  font-size: 18px;
+}
+
+.worklog-error {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 20px;
+  padding: 14px 18px;
+  border: 1px solid #fecaca;
+  border-radius: 10px;
+  background: #fef2f2;
+  color: #b91c1c;
+}
+
+.worklog-card {
+  overflow: hidden;
+  border: 1px solid #dbe3ef;
+  border-radius: 16px;
+  background: white;
+  box-shadow: 0 4px 15px rgba(15, 23, 42, 0.04);
+}
+
+.worklog-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 22px 24px;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.worklog-card-header h2 {
+  margin: 0 0 5px;
+  color: #17213a;
+  font-size: 20px;
+}
+
+.worklog-card-header p {
+  margin: 0;
+  color: #64748b;
+}
+
+.worklog-count {
+  padding: 7px 12px;
+  border-radius: 999px;
+  background: #eff6ff;
+  color: #2563eb;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.worklog-table-wrapper {
+  overflow-x: auto;
+}
+
+.worklog-table {
+  width: 100%;
+  min-width: 1100px;
+  border-collapse: collapse;
+}
+
+.worklog-table th,
+.worklog-table td {
+  padding: 17px 20px;
+  border-bottom: 1px solid #e2e8f0;
+  text-align: left;
+  vertical-align: middle;
+}
+
+.worklog-table th {
+  background: #f8fafc;
+  color: #64748b;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+.worklog-table tbody tr:hover {
+  background: #f8fafc;
+}
+
+.intern-info {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+}
+
+.intern-avatar {
+  display: grid;
+  width: 38px;
+  height: 38px;
+  flex-shrink: 0;
+  place-items: center;
+  border-radius: 10px;
+  background: #dbeafe;
+  color: #2563eb;
+}
+
+.intern-info strong,
+.intern-info span {
+  display: block;
+}
+
+.intern-info strong {
+  color: #1e293b;
+}
+
+.intern-info span {
+  margin-top: 4px;
+  color: #64748b;
+  font-size: 12px;
+}
+
+.date-info,
+.hours-info {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  color: #475569;
+  white-space: nowrap;
+}
+
+.completed-work {
+  max-width: 280px;
+  overflow: hidden;
+  color: #475569;
+  line-height: 1.5;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.reviewed-badge,
+.pending-badge {
+  display: inline-flex;
+  padding: 7px 11px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 750;
+  white-space: nowrap;
+}
+
+.reviewed-badge {
+  background: #dcfce7;
+  color: #15803d;
+}
+
+.pending-badge {
+  background: #fef3c7;
+  color: #92400e;
+}
+
+.worklog-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.view-button,
+.review-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  min-height: 38px;
+  padding: 0 13px;
+  border: 0;
+  border-radius: 9px;
+  cursor: pointer;
+  font-weight: 700;
+}
+
+.view-button {
+  background: #e0e7ff;
+  color: #3730a3;
+}
+
+.review-button {
+  background: #2563eb;
+  color: white;
+}
+
+.view-button:hover {
+  background: #c7d2fe;
+}
+
+.review-button:hover {
+  background: #1d4ed8;
+}
+
+.worklog-message {
+  padding: 70px 20px;
+  color: #64748b;
+  text-align: center;
+}
+
+/* MODALS */
+
+.worklog-modal-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  display: grid;
+  place-items: center;
+  padding: 20px;
+  overflow-y: auto;
+  background: rgba(15, 23, 42, 0.65);
+}
+
+.worklog-modal {
+  width: 100%;
+  max-width: 800px;
+  max-height: calc(100vh - 40px);
+  overflow-y: auto;
+  border-radius: 18px;
+  background: white;
+  box-shadow: 0 30px 80px rgba(0, 0, 0, 0.25);
+}
+
+.review-modal {
+  max-width: 650px;
+}
+
+.worklog-modal-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  padding: 22px 25px;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.worklog-modal-header span {
+  color: #2563eb;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+}
+
+.worklog-modal-header h2 {
+  margin: 6px 0 0;
+  color: #17213a;
+}
+
+.worklog-modal-header button {
+  display: grid;
+  place-items: center;
+  border: 0;
+  background: transparent;
+  color: #64748b;
+  cursor: pointer;
+}
+
+.worklog-details {
+  padding: 25px;
+}
+
+.detail-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 18px;
+  margin-bottom: 22px;
+}
+
+.detail-grid div {
+  padding: 15px;
+  border-radius: 10px;
+  background: #f8fafc;
+}
+
+.detail-grid label,
+.detail-section label {
+  display: block;
+  margin-bottom: 6px;
+  color: #64748b;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.detail-grid strong {
+  color: #1e293b;
+}
+
+.detail-section {
+  margin-top: 18px;
+}
+
+.detail-section p {
+  margin: 0;
+  padding: 13px;
+  border-radius: 9px;
+  background: #f8fafc;
+  color: #475569;
+  line-height: 1.6;
+}
+
+.feedback-section p {
+  background: #eff6ff;
+  color: #1d4ed8;
+}
+
+.review-form {
+  padding: 25px;
+}
+
+.review-summary {
+  margin-bottom: 20px;
+  padding: 14px;
+  border-radius: 10px;
+  background: #f8fafc;
+  color: #475569;
+  line-height: 1.8;
+}
+
+.review-form label {
+  display: block;
+  margin-bottom: 8px;
+  color: #1e293b;
+  font-weight: 700;
+}
+
+.review-form textarea {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 13px;
+  border: 1px solid #cbd5e1;
+  border-radius: 10px;
+  outline: none;
+  resize: vertical;
+  font-family: inherit;
+  font-size: 14px;
+}
+
+.review-form textarea:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px #dbeafe;
+}
+
+.modal-footer {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  padding: 18px 25px;
+  border-top: 1px solid #e2e8f0;
+}
+
+.cancel-button,
+.submit-feedback-button {
+  min-height: 42px;
+  padding: 0 17px;
+  border: 0;
+  border-radius: 9px;
+  cursor: pointer;
+  font-weight: 700;
+}
+
+.cancel-button {
+  background: #e2e8f0;
+  color: #334155;
+}
+
+.submit-feedback-button {
+  background: #2563eb;
+  color: white;
+}
+
+.submit-feedback-button:disabled {
+  cursor: wait;
+  opacity: 0.6;
+}
+
+@media (max-width: 768px) {
+  .worklog-page {
+    padding: 24px 16px;
+  }
+
+  .worklog-header h1 {
+    font-size: 32px;
+  }
+
+  .worklog-card-header {
+    align-items: flex-start;
+    gap: 15px;
+  }
+
+  .detail-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .worklog-actions {
+    flex-direction: column;
+  }
+
+  .view-button,
+  .review-button {
+    width: 100%;
+  }
+}

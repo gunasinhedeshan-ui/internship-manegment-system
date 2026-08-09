@@ -1,0 +1,281 @@
+.intern-page {
+  padding: 40px;
+  background: #f5f8fc;
+  min-height: calc(100vh - 80px);
+}
+
+.intern-page-header {
+  margin-bottom: 28px;
+}
+
+.intern-eyebrow {
+  color: #2563eb;
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+}
+
+.intern-page-header h1 {
+  margin: 10px 0 6px;
+  color: #172033;
+  font-size: 42px;
+  font-weight: 800;
+}
+
+.intern-page-header p {
+  margin: 0;
+  color: #64748b;
+  font-size: 18px;
+}
+
+.intern-toolbar {
+  display: flex;
+  gap: 14px;
+  padding: 16px;
+  margin-bottom: 24px;
+  background: white;
+  border: 1px solid #dbe3ef;
+  border-radius: 15px;
+}
+
+.intern-search {
+  position: relative;
+  flex: 1;
+}
+
+.intern-search svg {
+  position: absolute;
+  top: 50%;
+  left: 15px;
+  color: #94a3b8;
+  transform: translateY(-50%);
+}
+
+.intern-search input {
+  width: 100%;
+  height: 46px;
+  padding: 0 15px 0 45px;
+  border: 1px solid #cbd5e1;
+  border-radius: 10px;
+  outline: none;
+  font-size: 15px;
+  box-sizing: border-box;
+}
+
+.intern-toolbar select {
+  min-width: 190px;
+  height: 46px;
+  padding: 0 14px;
+  border: 1px solid #cbd5e1;
+  border-radius: 10px;
+  background: white;
+  font-size: 15px;
+}
+
+.intern-search input:focus,
+.intern-toolbar select:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px #dbeafe;
+}
+
+.intern-error {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 15px;
+  margin-bottom: 20px;
+  border-radius: 10px;
+  background: #fef2f2;
+  color: #b91c1c;
+}
+
+.intern-task-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.intern-task-card {
+  padding: 22px;
+  background: white;
+  border: 1px solid #dbe3ef;
+  border-radius: 16px;
+  transition: 0.2s ease;
+}
+
+.intern-task-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 30px rgb(15 23 42 / 8%);
+}
+
+.intern-task-top {
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+}
+
+.intern-task-top h2 {
+  margin: 0 0 8px;
+  color: #172033;
+  font-size: 19px;
+}
+
+.intern-task-top p {
+  margin: 0;
+  color: #64748b;
+  line-height: 1.5;
+}
+
+.intern-status {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  height: fit-content;
+  padding: 7px 11px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 750;
+  white-space: nowrap;
+}
+
+.intern-status.todo {
+  background: #e2e8f0;
+  color: #475569;
+}
+
+.intern-status.progress {
+  background: #dbeafe;
+  color: #1d4ed8;
+}
+
+.intern-status.submitted {
+  background: #fef3c7;
+  color: #92400e;
+}
+
+.intern-status.revision {
+  background: #fee2e2;
+  color: #b91c1c;
+}
+
+.intern-status.completed {
+  background: #dcfce7;
+  color: #15803d;
+}
+
+.intern-task-meta {
+  display: flex;
+  gap: 35px;
+  padding: 18px 0;
+  margin-top: 18px;
+  border-top: 1px solid #e2e8f0;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.intern-task-meta div {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.intern-task-meta strong {
+  color: #64748b;
+  font-size: 12px;
+  text-transform: uppercase;
+}
+
+.intern-task-meta span {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  color: #334155;
+}
+
+.intern-progress {
+  margin-top: 18px;
+}
+
+.intern-progress-header {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 8px;
+  color: #64748b;
+  font-size: 13px;
+}
+
+.intern-progress-header strong {
+  color: #172033;
+}
+
+.intern-progress-bar {
+  height: 8px;
+  overflow: hidden;
+  border-radius: 999px;
+  background: #e2e8f0;
+}
+
+.intern-progress-bar div {
+  height: 100%;
+  border-radius: inherit;
+  background: #2563eb;
+}
+
+.intern-empty,
+.intern-loading {
+  padding: 70px 20px;
+  text-align: center;
+  color: #64748b;
+}
+
+.intern-empty {
+  grid-column: 1 / -1;
+  background: white;
+  border: 1px solid #dbe3ef;
+  border-radius: 16px;
+}
+
+.intern-empty svg {
+  color: #94a3b8;
+}
+
+.intern-empty h2 {
+  margin: 12px 0 5px;
+  color: #334155;
+}
+
+.intern-empty p {
+  margin: 0;
+}
+
+@media (max-width: 900px) {
+  .intern-task-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 700px) {
+  .intern-page {
+    padding: 22px 16px;
+  }
+
+  .intern-page-header h1 {
+    font-size: 32px;
+  }
+
+  .intern-toolbar {
+    flex-direction: column;
+  }
+
+  .intern-toolbar select {
+    width: 100%;
+  }
+
+  .intern-task-top {
+    flex-direction: column;
+  }
+
+  .intern-task-meta {
+    flex-direction: column;
+    gap: 15px;
+  }
+}

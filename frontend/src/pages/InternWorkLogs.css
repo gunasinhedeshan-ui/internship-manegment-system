@@ -1,0 +1,408 @@
+.intern-worklogs-page {
+  padding: 42px;
+  min-height: calc(100vh - 80px);
+  background: #f5f7fb;
+}
+
+/* Header */
+
+.worklogs-header {
+  margin-bottom: 30px;
+}
+
+.module-label {
+  color: #2563eb;
+  font-size: 14px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.worklogs-header h1 {
+  margin: 12px 0 6px;
+  font-size: 42px;
+  color: #14213d;
+}
+
+.worklogs-header p {
+  margin: 0;
+  font-size: 18px;
+  color: #64748b;
+}
+
+/* Alerts */
+
+.worklog-alert {
+  padding: 14px 18px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+  font-weight: 600;
+}
+
+.worklog-alert.error {
+  background: #fee2e2;
+  color: #b91c1c;
+  border: 1px solid #fecaca;
+}
+
+.worklog-alert.success {
+  background: #dcfce7;
+  color: #166534;
+  border: 1px solid #bbf7d0;
+}
+
+/* Main Card */
+
+.worklog-card,
+.previous-logs {
+  background: white;
+  border: 1px solid #e2e8f0;
+  border-radius: 18px;
+  padding: 30px;
+  margin-bottom: 30px;
+  box-shadow: 0 5px 20px rgba(15, 23, 42, 0.04);
+}
+
+/* Card Header */
+
+.card-header,
+.previous-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 28px;
+}
+
+.card-header h2,
+.previous-header h2 {
+  margin: 0;
+  font-size: 24px;
+  color: #14213d;
+}
+
+.card-header p,
+.previous-header p {
+  margin: 6px 0 0;
+  color: #64748b;
+}
+
+.log-icon {
+  width: 48px;
+  height: 48px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #eff6ff;
+  font-size: 24px;
+}
+
+/* Form */
+
+.form-group {
+  margin-bottom: 22px;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: 700;
+  color: #334155;
+}
+
+.form-group input,
+.form-group textarea {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 13px 15px;
+  border: 1px solid #cbd5e1;
+  border-radius: 10px;
+  font-size: 15px;
+  font-family: inherit;
+  outline: none;
+  transition: 0.2s;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+}
+
+.form-group textarea {
+  resize: vertical;
+}
+
+/* Tasks */
+
+.task-selection {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.task-option {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 15px;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.task-option:hover {
+  border-color: #93c5fd;
+  background: #f8fbff;
+}
+
+.task-option.selected {
+  border-color: #2563eb;
+  background: #eff6ff;
+}
+
+.task-option input {
+  width: 18px;
+  height: 18px;
+}
+
+.task-option div {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.task-option strong {
+  color: #1e293b;
+}
+
+.task-option span {
+  color: #64748b;
+  font-size: 13px;
+}
+
+.task-option small {
+  padding: 5px 9px;
+  border-radius: 20px;
+  font-weight: 700;
+  font-size: 11px;
+}
+
+.status.todo {
+  background: #f1f5f9;
+  color: #475569;
+}
+
+.status.in_progress {
+  background: #dbeafe;
+  color: #1d4ed8;
+}
+
+.status.completed {
+  background: #dcfce7;
+  color: #15803d;
+}
+
+.no-tasks {
+  padding: 20px;
+  text-align: center;
+  background: #f8fafc;
+  border-radius: 10px;
+  color: #64748b;
+}
+
+/* Submit */
+
+.form-actions {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 30px;
+  padding-top: 20px;
+  border-top: 1px solid #e2e8f0;
+}
+
+.submit-log-btn {
+  border: none;
+  background: #2563eb;
+  color: white;
+  padding: 13px 25px;
+  border-radius: 10px;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.submit-log-btn:hover {
+  background: #1d4ed8;
+  transform: translateY(-1px);
+}
+
+.submit-log-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* Previous Logs */
+
+.log-count {
+  background: #eff6ff;
+  color: #2563eb;
+  padding: 7px 12px;
+  border-radius: 20px;
+  font-weight: 700;
+  font-size: 13px;
+}
+
+.empty-logs {
+  padding: 50px 20px;
+  text-align: center;
+  border: 1px dashed #cbd5e1;
+  border-radius: 12px;
+}
+
+.empty-icon {
+  font-size: 40px;
+  margin-bottom: 10px;
+}
+
+.empty-logs h3 {
+  margin: 0 0 6px;
+  color: #334155;
+}
+
+.empty-logs p {
+  margin: 0;
+  color: #64748b;
+}
+
+/* Logs List */
+
+.logs-list {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.log-item {
+  display: flex;
+  gap: 20px;
+  padding: 20px;
+  border: 1px solid #e2e8f0;
+  border-radius: 14px;
+  background: #fafcff;
+}
+
+.log-date {
+  min-width: 130px;
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.log-date strong {
+  color: #1e293b;
+}
+
+.log-date span {
+  color: #2563eb;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.log-content {
+  flex: 1;
+}
+
+.log-content h3 {
+  margin: 0 0 10px;
+  color: #1e293b;
+}
+
+.log-content p {
+  margin: 7px 0;
+  color: #64748b;
+  line-height: 1.5;
+}
+
+.feedback-box {
+  margin-top: 15px;
+  padding: 14px;
+  border-radius: 10px;
+  background: #f0fdf4;
+  border: 1px solid #bbf7d0;
+}
+
+.feedback-box strong {
+  color: #166534;
+}
+
+.feedback-box p {
+  color: #166534;
+}
+
+.pending-review {
+  display: inline-block;
+  margin-top: 12px;
+  padding: 6px 10px;
+  border-radius: 20px;
+  background: #fff7ed;
+  color: #c2410c;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+/* Loading */
+
+.worklogs-loading {
+  min-height: 400px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #64748b;
+  font-size: 18px;
+}
+
+/* Responsive */
+
+@media (max-width: 768px) {
+  .intern-worklogs-page {
+    padding: 22px 16px;
+  }
+
+  .worklogs-header h1 {
+    font-size: 32px;
+  }
+
+  .worklog-card,
+  .previous-logs {
+    padding: 20px;
+  }
+
+  .card-header,
+  .previous-header {
+    align-items: flex-start;
+    gap: 15px;
+  }
+
+  .log-item {
+    flex-direction: column;
+  }
+
+  .log-date {
+    min-width: auto;
+  }
+
+  .task-option {
+    flex-wrap: wrap;
+  }
+
+  .form-actions {
+    justify-content: stretch;
+  }
+
+  .submit-log-btn {
+    width: 100%;
+  }
+}
